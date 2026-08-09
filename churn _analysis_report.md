@@ -2,7 +2,6 @@
 
 ### 1\. Project Overview & Business Challenge
 
-  * **Context**: In the highly competitive Over-The-Top (OTT) streaming landscape (e.g., Netflix, Hotstar, Prime), retaining subscribers is vital for survival.
   * **Objective**: Act as a Data Analyst to identify high-risk subscribers using multi-dimensional datasets covering demographics, subscription tiers, and support escalations.
   * **Value**: This project delivers a business solution rather than a simple coding exercise, making it portfolio-ready for E-commerce, SaaS, Fintech, and Adtech industries.
 
@@ -18,18 +17,12 @@
   * **Data Cleaning**: Using `numpy` and `pandas` to manage data types, rename and select specific columns, perform quality checks (QCs), and handle missing or null values.
   * **Feature Engineering**: Creating new calculated columns, performing data transformations, applying filters, and calculating metrics like tenure, churn rates, and customer aging.
   * **Data Analysis & EDA**: Leveraging `numpy` and `pandas` for aggregations, group-by operations, and pivot tables.
-  * **Visualization & Reporting**: Creating behavioral visualizations with `matplotlib` and `seaborn`, and translating technical findings into executive PowerPoint presentations containing key insights, next steps, and resume-impact points.
+  * **Visualization & Reporting**: Creating behavioral visualizations with `matplotlib` and `seaborn`, 
 
 ### 4\. Churn Definition by Business
 
   * **Core Concept**: Churn analysis investigates why customers stop doing business with a company by evaluating three core pillars: **Who** left/will leave, **Why** they behaved that way, and **When** they hit the "danger zone" to leave.
-  * **Industry Variations**:
-      * *SaaS*: Subscription canceled.
-      * *E-commerce*: No purchase within 90 days.
-      * *Adtech*: Using the service/app within a 90-120 day window.
-      * *Streaming*: Membership status becomes inactive.
-      * *Telecom*: Account terminated.
-      * *Banking*: No transactions for a designated number of months ($X$ months).
+ 
 
 ### 5\. Relational Database Schema
 
